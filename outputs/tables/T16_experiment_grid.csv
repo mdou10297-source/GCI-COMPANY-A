@@ -1,0 +1,15 @@
+run,description,model,feature_set,n_features_in,hyperparameters,validation
+B0,Prior-only dummy,dummy,F0,1,strategy=prior,"V1 (all); V2 and V3 for F1/F2 runs; prior-corrected metrics at 1%, 2%, 3%"
+B1,"Logistic regression, handset age only",logreg,F0,1,"L2, C=0.1","V1 (all); V2 and V3 for F1/F2 runs; prior-corrected metrics at 1%, 2%, 3%"
+LO-F1,"Logistic regression, handset-focused",logreg,F1,13,"L2, C=0.1","V1 (all); V2 and V3 for F1/F2 runs; prior-corrected metrics at 1%, 2%, 3%"
+RF-F1,"Random forest, handset-focused",rf,F1,13,"300 trees, min_samples_leaf=50, max_features=sqrt","V1 (all); V2 and V3 for F1/F2 runs; prior-corrected metrics at 1%, 2%, 3%"
+HG-F1,"Gradient boosting (HGB), handset-focused",hgb,F1,13,"lr=0.05, <=400 iter, 31 leaves, min_leaf=100, l2=1, early stopping","V1 (all); V2 and V3 for F1/F2 runs; prior-corrected metrics at 1%, 2%, 3%"
+LO-F2,"Logistic regression, broad permitted",logreg,F2,105,"L2, C=0.1","V1 (all); V2 and V3 for F1/F2 runs; prior-corrected metrics at 1%, 2%, 3%"
+RF-F2,"Random forest, broad permitted",rf,F2,105,"300 trees, min_samples_leaf=50, max_features=sqrt","V1 (all); V2 and V3 for F1/F2 runs; prior-corrected metrics at 1%, 2%, 3%"
+HG-F2,"Gradient boosting (HGB), broad permitted",hgb,F2,105,"lr=0.05, <=400 iter, 31 leaves, min_leaf=100, l2=1, early stopping","V1 (all); V2 and V3 for F1/F2 runs; prior-corrected metrics at 1%, 2%, 3%"
+LO-F3,"Logistic regression, broad + conditional",logreg,F3,118,"L2, C=0.1","V1 (all); V2 and V3 for F1/F2 runs; prior-corrected metrics at 1%, 2%, 3%"
+RF-F3,"Random forest, broad + conditional",rf,F3,118,"300 trees, min_samples_leaf=50, max_features=sqrt","V1 (all); V2 and V3 for F1/F2 runs; prior-corrected metrics at 1%, 2%, 3%"
+HG-F3,"Gradient boosting (HGB), broad + conditional",hgb,F3,118,"lr=0.05, <=400 iter, 31 leaves, min_leaf=100, l2=1, early stopping","V1 (all); V2 and V3 for F1/F2 runs; prior-corrected metrics at 1%, 2%, 3%"
+A1,HGB on F2 without tenure-derived features,hgb,F2,,,"V1, V2: dependence on the 11-month spike"
+A2,HGB on F3 dropping one conditional group at a time,hgb,F3,,,V1: which conditional group adds signal
+E0,EDA rule: tenure >= 11 and handset >= 300 days (optimistic),rule,-,,none,V1 context only

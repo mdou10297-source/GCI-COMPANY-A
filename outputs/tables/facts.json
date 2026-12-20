@@ -1,0 +1,89 @@
+{
+ "undocumented_cols": [
+  "recv_sms_Mean",
+  "iwylis_vce_Mean",
+  "Customer_ID"
+ ],
+ "n_cols_with_missing": 43,
+ "max_missing": [
+  "numbcars",
+  49.366
+ ],
+ "neg_eqpdays": 133,
+ "actvsubs0": 81,
+ "ovr_mismatch": 187,
+ "churn_rate": 49.562,
+ "rho_id_tenure": -0.8315495221403628,
+ "auc_id": 0.47530902847410345,
+ "id_churn_first": 49.25,
+ "id_churn_last": 37.62,
+ "top20_rev_share": 42.270345049473065,
+ "median_rev_stay": 48.87625,
+ "median_rev_churn": 47.49,
+ "median_mou_stay": 380.5,
+ "median_mou_churn": 329.75,
+ "rev_q1": 52.8848083483845,
+ "rev_q5": 48.472075869336145,
+ "mou_q1": 55.2384773559356,
+ "mou_q5": 45.663086035538605,
+ "mrc_q1": 55.20787936895319,
+ "mrc_q5": 43.637492240844196,
+ "voice_only_pct": 86.607,
+ "ten_7_10": 33.46599555191385,
+ "ten_11_12": 63.72493244204238,
+ "ten_13p": 50.89924064123629,
+ "n_ten_11_12": 14062,
+ "share_ten_11_12": 14.062,
+ "eq_lt300": 39.44046485999098,
+ "eq_ge300": 56.28984735238792,
+ "share_eq_ge300": 60.073,
+ "rho_eq_months": 0.4541639115537608,
+ "eq_gradient_25p": [
+  33.268775554120936,
+  57.407407407407405
+ ],
+ "eq_gradient_13_24": [
+  43.80063835011048,
+  53.90660734334068
+ ],
+ "n_active_quality": 78752,
+ "zero_fail_churn": 55.726927939317314,
+ "fail_q1": 46.09866040251413,
+ "fail_q5": 51.698304869532095,
+ "care0": 51.761473820297354,
+ "care10": 42.867332382310984,
+ "care_any_share": 44.308,
+ "area_chi2_p": 8.530674844203096e-47,
+ "area_range": [
+  45.90293098014497,
+  56.90850277264325
+ ],
+ "asl_y": 40.92996555683123,
+ "asl_n": 50.95975088306377,
+ "hp_le30": 57.46148539894228,
+ "hp_gt150": 41.0197938520478,
+ "webcap_missing": 59.15202669545588,
+ "best_auc": [
+  "eqpdays",
+  0.5739759638966161
+ ],
+ "n_auc_gt_55": 2,
+ "max_abs_corr_with_churn": 0.12812537096763968,
+ "gsma_monthly_equiv": 1.2763733707280012,
+ "inflation_vs_1_3pct": [
+  16.520666666666667,
+  49.562
+ ],
+ "zone": {
+  "n": 58571,
+  "share": 58.571,
+  "churn": 56.3606562974851,
+  "rest": 39.95027637645128,
+  "odds_ratio": 1.9412839141198603,
+  "rev_share": 51.203023586121276,
+  "median_rev": 41.4,
+  "churners_share": 66.60546386344377,
+  "rule_auc": 0.5906861806398556
+ },
+ "scorecard_top": "A. Handset-lifecycle / contract-window retention"
+}

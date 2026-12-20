@@ -1,0 +1,16 @@
+tier,revenue_tertile,n,churn_share_pct,mean_revenue
+Bottom 50%,Low revenue,11996,36.4,27.39
+Bottom 50%,Mid revenue,13649,35.1,47.59
+Bottom 50%,High revenue,14294,37.52,102.27
+50-80th pct,Low revenue,8413,57.42,27.38
+50-80th pct,Mid revenue,7925,57.51,47.54
+50-80th pct,High revenue,7620,56.54,101.48
+80-90th pct (next 10%),Low revenue,2783,66.91,27.67
+80-90th pct (next 10%),Mid revenue,2643,65.87,47.5
+80-90th pct (next 10%),High revenue,2543,66.85,101.41
+90-95th pct,Low revenue,1363,71.46,27.03
+90-95th pct,Mid revenue,1341,73.15,47.58
+90-95th pct,High revenue,1275,70.2,100.71
+Top 5%,Low revenue,2015,81.09,22.28
+Top 5%,Mid revenue,1055,78.96,47.2
+Top 5%,High revenue,792,77.15,100.69

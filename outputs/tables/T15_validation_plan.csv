@@ -1,0 +1,10 @@
+split,definition,rows,churn_pct
+hold-out,"20% stratified, untouched until the final model",20000,49.6
+V1 development,"5-fold x 2 repeats, stratified",80000,49.6
+V2 cohort 6-10 months,held out; train on the other cohorts,14780,33.8
+V2 cohort 11-12 months,held out; train on the other cohorts,11251,63.5
+V2 cohort 13-18 months,held out; train on the other cohorts,19262,52.8
+V2 cohort 19-30 months,held out; train on the other cohorts,24209,50.6
+V2 cohort 31+ months,held out; train on the other cohorts,10498,48.7
+V3 train (older IDs),oldest 70% of IDs,56000,51.7
+V3 test (newer IDs),newest 30% of IDs; shift stress test,24000,44.5

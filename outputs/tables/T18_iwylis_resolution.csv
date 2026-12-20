@@ -1,0 +1,8 @@
+check,result,reading
+Rows where iwylis_vce_Mean exceeds received voice calls,0,0 means it behaves like a subset of inbound calls
+"Non-zero iwylis but zero documented minutes, and the reverse",0 / 0,0 / 0 means identical activity pattern
+Spearman with documented mouiwylisv_Mean,0.969,near-duplicate of a permitted feature
+Implied minutes per call (5th / 50th / 95th pct),0.48 / 1.76 / 6.35,plausible call lengths for inbound mobile-to-mobile calls
+Single-column AUC: iwylis vs documented sibling,0.464 vs 0.464,no unusual signal
+Spearman with tenure,-0.052,not a tenure proxy
+DECISION,stays CONDITIONAL (F3 and ablation A2 only),"Data are consistent with 'number of inbound wireless-to-wireless voice calls', but a name-based inference is not a verified definition. F2 loses little because its documented sibling is already included. Ask Company A for the definition."

@@ -1,0 +1,21 @@
+check,n_rows,pct_rows,comment
+drop_blk != drop_vce+drop_dat+blck_vce+blck_dat,0,0.0,identity holds
+attempt != plcd_vce+plcd_dat,0,0.0,identity holds
+complete != comp_vce+comp_dat,0,0.0,identity holds
+ovrrev != vceovr+datovr (>0.01),187,0.187,documented as overage revenue; max gap 42.6
+rev_Mean < 0,5,0.005,negative monthly revenue (credits/refunds?)
+totmrc_Mean < 0,23,0.023,negative recurring charge
+eqpdays < 0,133,0.133,equipment dated AFTER the snapshot: timing inconsistency
+actvsubs == 0,81,0.081,no active subscriber: may already be deactivated
+actvsubs > uniqsubs,0,0.0,none
+eqpdays > tenure*30.4 + 30,0,0.0,equipment can never be older than the account (+1 month): holds
+mou_Mean == 0,1615,1.615,zero-usage lines
+months == 6 (minimum),1295,1.295,no customers with tenure under 6 months: left-truncated population
+recv_sms_Mean is zero,99128,99.128,near-constant column; recv_sms_Mean also undocumented
+callfwdv_Mean is zero,99567,99.567,near-constant column
+rev_Mean: beyond 3 IQR of quartiles,2046,2.046,"p99=227.9, max=3,843.3: heavy right tail"
+mou_Mean: beyond 3 IQR of quartiles,1118,1.118,"p99=2,422.4, max=12,206.8: heavy right tail"
+change_mou: beyond 3 IQR of quartiles,5179,5.179,"p99=751.5, max=31,219.2: heavy right tail"
+change_rev: beyond 3 IQR of quartiles,16292,16.292,"p99=121.9, max=9,963.7: heavy right tail"
+custcare_Mean: beyond 3 IQR of quartiles,7455,7.455,"p99=20.3, max=675.3: heavy right tail"
+roam_Mean: beyond 3 IQR of quartiles,15626,15.626,"p99=22.4, max=3,685.2: heavy right tail"

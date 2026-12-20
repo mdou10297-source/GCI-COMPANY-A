@@ -1,0 +1,13 @@
+candidate,is_default,params,inner_roc_auc,inner_roc_auc_sd,inner_brier
+0,True,"{'m__learning_rate': 0.05, 'm__max_leaf_nodes': 31, 'm__min_samples_leaf': 100, 'm__l2_regularization': 1.0, 'm__max_features': 1.0}",0.68049,0.0046,0.2248
+1,False,"{'m__min_samples_leaf': 100, 'm__max_leaf_nodes': 63, 'm__max_features': 0.5, 'm__learning_rate': 0.05, 'm__l2_regularization': 0.0}",0.68063,0.0043,0.22463
+2,False,"{'m__min_samples_leaf': 100, 'm__max_leaf_nodes': 63, 'm__max_features': 1.0, 'm__learning_rate': 0.05, 'm__l2_regularization': 1.0}",0.67999,0.00442,0.2248
+3,False,"{'m__min_samples_leaf': 50, 'm__max_leaf_nodes': 8, 'm__max_features': 0.5, 'm__learning_rate': 0.1, 'm__l2_regularization': 10.0}",0.67998,0.00398,0.22509
+4,False,"{'m__min_samples_leaf': 200, 'm__max_leaf_nodes': 31, 'm__max_features': 0.5, 'm__learning_rate': 0.05, 'm__l2_regularization': 0.0}",0.68201,0.005,0.22432
+5,False,"{'m__min_samples_leaf': 100, 'm__max_leaf_nodes': 15, 'm__max_features': 1.0, 'm__learning_rate': 0.1, 'm__l2_regularization': 1.0}",0.67996,0.00366,0.22498
+6,False,"{'m__min_samples_leaf': 100, 'm__max_leaf_nodes': 31, 'm__max_features': 0.5, 'm__learning_rate': 0.03, 'm__l2_regularization': 0.0}",0.68254,0.00349,0.2242
+7,False,"{'m__min_samples_leaf': 200, 'm__max_leaf_nodes': 63, 'm__max_features': 0.5, 'm__learning_rate': 0.05, 'm__l2_regularization': 0.0}",0.68162,0.0038,0.22437
+8,False,"{'m__min_samples_leaf': 50, 'm__max_leaf_nodes': 63, 'm__max_features': 0.5, 'm__learning_rate': 0.1, 'm__l2_regularization': 1.0}",0.67809,0.00468,0.22539
+9,False,"{'m__min_samples_leaf': 100, 'm__max_leaf_nodes': 63, 'm__max_features': 0.5, 'm__learning_rate': 0.1, 'm__l2_regularization': 0.0}",0.6786,0.00398,0.22524
+10,False,"{'m__min_samples_leaf': 400, 'm__max_leaf_nodes': 8, 'm__max_features': 0.5, 'm__learning_rate': 0.03, 'm__l2_regularization': 10.0}",0.67869,0.00375,0.22569
+11,False,"{'m__min_samples_leaf': 200, 'm__max_leaf_nodes': 63, 'm__max_features': 1.0, 'm__learning_rate': 0.03, 'm__l2_regularization': 10.0}",0.68082,0.00482,0.22464

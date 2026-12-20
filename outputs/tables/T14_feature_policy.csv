@@ -1,0 +1,125 @@
+feature,origin,class,reason,group
+rev_Mean,raw,permitted,,
+mou_Mean,raw,permitted,,
+totmrc_Mean,raw,permitted,,
+da_Mean,raw,permitted,,
+ovrmou_Mean,raw,permitted,,
+ovrrev_Mean,raw,permitted,,
+vceovr_Mean,raw,permitted,,
+datovr_Mean,raw,permitted,,
+roam_Mean,raw,permitted,,
+change_mou,raw,conditional,% change vs a 3-month baseline whose window is undocumented; may include pre-churn run-down.,
+change_rev,raw,conditional,Same concern as change_mou.,
+drop_vce_Mean,raw,permitted,,
+drop_dat_Mean,raw,permitted,,
+blck_vce_Mean,raw,permitted,,
+blck_dat_Mean,raw,permitted,,
+unan_vce_Mean,raw,permitted,,
+unan_dat_Mean,raw,permitted,,
+plcd_vce_Mean,raw,permitted,,
+plcd_dat_Mean,raw,permitted,,
+recv_vce_Mean,raw,permitted,,
+recv_sms_Mean,raw,excluded,Undocumented and 99.1% zero.,
+comp_vce_Mean,raw,permitted,,
+comp_dat_Mean,raw,permitted,,
+custcare_Mean,raw,conditional,Care calls may include cancellation or save calls near the snapshot (observed direction is inverse).,
+ccrndmou_Mean,raw,conditional,Care-call minutes; same concern.,
+cc_mou_Mean,raw,conditional,Care-call minutes; same concern.,
+inonemin_Mean,raw,permitted,,
+threeway_Mean,raw,permitted,,
+mou_cvce_Mean,raw,permitted,,
+mou_cdat_Mean,raw,permitted,,
+mou_rvce_Mean,raw,permitted,,
+owylis_vce_Mean,raw,permitted,,
+mouowylisv_Mean,raw,permitted,,
+iwylis_vce_Mean,raw,conditional,No official description (name suggests inbound wireless-to-wireless calls).,
+mouiwylisv_Mean,raw,permitted,,
+peak_vce_Mean,raw,permitted,,
+peak_dat_Mean,raw,permitted,,
+mou_peav_Mean,raw,permitted,,
+mou_pead_Mean,raw,permitted,,
+opk_vce_Mean,raw,permitted,,
+opk_dat_Mean,raw,permitted,,
+mou_opkv_Mean,raw,permitted,,
+mou_opkd_Mean,raw,permitted,,
+drop_blk_Mean,raw,excluded,Exact sum of four failure counts; replaced by usage-normalised rates.,
+attempt_Mean,raw,permitted,,
+complete_Mean,raw,excluded,Exact sum of comp_vce + comp_dat; replaced by completion_rate.,
+callfwdv_Mean,raw,excluded,99.6% zero; almost no information.,
+callwait_Mean,raw,permitted,,
+months,raw,permitted,,
+Customer_ID,raw,excluded,"Identifier; Spearman with tenure -0.83, so it encodes acquisition order.",
+uniqsubs,raw,permitted,,
+actvsubs,raw,conditional,Lines may already be deactivated; share with active < unique subscribers differs by class.,
+new_cell,raw,permitted,,
+crclscod,raw,permitted,,
+asl_flag,raw,permitted,,
+totcalls,raw,permitted,,
+totmou,raw,permitted,,
+totrev,raw,permitted,,
+adjrev,raw,conditional,Billing-adjusted lifetime revenue; adjustments may post after closure (ratio to totrev is identical for both classes).,
+adjmou,raw,conditional,Billing-adjusted lifetime minutes; same concern.,
+adjqty,raw,conditional,Billing-adjusted lifetime calls; same concern.,
+avgrev,raw,permitted,,
+avgmou,raw,permitted,,
+avgqty,raw,permitted,,
+avg3mou,raw,permitted,,
+avg3qty,raw,permitted,,
+avg3rev,raw,permitted,,
+avg6mou,raw,permitted,,
+avg6qty,raw,permitted,,
+avg6rev,raw,permitted,,
+prizm_social_one,raw,permitted,,
+area,raw,permitted,,
+dualband,raw,permitted,,
+refurb_new,raw,permitted,,
+hnd_price,raw,permitted,,
+phones,raw,permitted,,
+models,raw,permitted,,
+hnd_webcap,raw,permitted,,
+truck,raw,permitted,,
+rv,raw,permitted,,
+ownrent,raw,permitted,,
+lor,raw,permitted,,
+dwlltype,raw,permitted,,
+marital,raw,permitted,,
+adults,raw,permitted,,
+infobase,raw,permitted,,
+income,raw,permitted,,
+numbcars,raw,permitted,,
+HHstatin,raw,permitted,,
+dwllsize,raw,permitted,,
+forgntvl,raw,permitted,,
+ethnic,raw,permitted,,
+kid0_2,raw,permitted,,
+kid3_5,raw,permitted,,
+kid6_10,raw,permitted,,
+kid11_15,raw,permitted,,
+kid16_17,raw,permitted,,
+creditcd,raw,permitted,,
+eqpdays,raw,permitted,Permitted; replaced by eq_age_days and eq_neg_flag (negatives clipped).,
+eq_age_days,engineered,permitted,Handset age with negatives clipped to 0.,handset lifecycle
+eq_neg_flag,engineered,permitted,Keeps the 133 snapshot-timing oddities visible.,handset lifecycle
+eq_tenure_ratio,engineered,permitted,Separates 'never upgraded' from 'upgraded long ago' at the same handset age.,handset lifecycle
+days_before_handset,engineered,permitted,Account age when the current handset arrived; continuous alternative to an upgrade flag.,handset lifecycle
+handset_turnover,engineered,permitted,Upgrade propensity: handsets issued per year of tenure.,handset lifecycle
+overage_share,engineered,permitted,Bill-shock exposure relative to revenue.,customer value
+rev_per_min,engineered,permitted,Price paid per minute; value-for-money proxy.,customer value
+rev_trend_3v6,engineered,permitted,Recent revenue vs six-month level.,customer value
+rev_3_vs_life,engineered,permitted,Recent revenue vs lifetime average.,customer value
+mou_trend_3v6,engineered,permitted,Usage direction without relying on change_mou.,usage trend
+mou_3_vs_life,engineered,permitted,Recent usage vs lifetime average.,usage trend
+peak_share,engineered,permitted,Peak share of voice minutes.,usage mix
+inbound_share,engineered,permitted,Inbound share of voice calls.,usage mix
+short_inbound_share,engineered,permitted,Short inbound calls per inbound call.,usage mix
+roam_per_call,engineered,permitted,Roaming intensity.,usage mix
+data_user,engineered,permitted,Any completed data call (86.6% have none).,usage mix
+completion_rate,engineered,permitted,Completed share of attempts.,service quality
+fail_rate,engineered,permitted,Dropped+blocked per attempt; fixes the usage confounding seen in F07.,service quality
+drop_rate_vce,engineered,permitted,Dropped voice calls per voice call.,service quality
+blk_rate_vce,engineered,permitted,Blocked voice calls per placed call.,service quality
+unan_rate_vce,engineered,permitted,Unanswered per placed call.,service quality
+data_fail_rate,engineered,permitted,Failed data calls per placed data call (missing for voice-only).,service quality
+care_per_100min,engineered,conditional,Care calls per 100 minutes; inherits the care timing concern.,care
+active_sub_ratio,engineered,conditional,Active share of subscribers; inherits the actvsubs concern.,household
+adj_rev_ratio,engineered,conditional,Adjustment share of lifetime revenue; inherits the adjusted-metric concern.,billing

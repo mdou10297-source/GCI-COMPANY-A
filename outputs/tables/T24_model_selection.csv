@@ -1,0 +1,7 @@
+run,roc_auc_mean,diff_vs_best,p_raw,p_holm,not_significantly_worse,selected
+LO-F1,0.6193,-0.06371,0.0,0.0,False,False
+HG-F1,0.63283,-0.05017,0.0,0.0,False,False
+RF-F1,0.63232,-0.05068,0.0,0.0,False,False
+LO-F2,0.66859,-0.01442,3e-05,3e-05,False,False
+HG-F2,0.68301,0.0,,,True,True
+RF-F2,0.66908,-0.01393,0.0,0.0,False,False

@@ -1,0 +1,12 @@
+assumption,why it matters,status,possible source,handling until known
+Real base rate of 31-60 day churn (pi),"Converts sample probabilities to precision, lift and counts",Missing,"Client's monthly churn; external range 0.75-3% (S5), ~1.3% (S4)","Scenarios 1%, 2%, 3%"
+How the sample was drawn,Validates prior correction (label-only sampling),Missing,Ask Company A,Blocks absolute metrics
+Observation date and feature windows,Confirms features end before the 31-60 day window,Missing,Ask Company A,Blocks leakage sign-off
+Contract terms and cause of the 11-month spike,Explains the largest single pattern,Missing,Ask Company A,Affects `months` use
+Margin rate (m),Turns revenue into value at stake,Missing,Client finance,Revenue only as a proxy
+Offer cost (c),"Handset subsidy, discount, early-upgrade fee, contact cost",Missing,Client offer design,Sensitivity range
+Treatment effect (s or tau),Share of would-be churners an offer saves,Missing,Past campaigns or randomised pilot,Sensitivity range
+Retention horizon (H),Months of margin kept after a save,Missing,Client survival data,Sensitivity range
+Campaign capacity (top K%),Sets the operating point,Missing,Client operations,Evaluate at 5/10/20%
+Voluntary vs involuntary churn split,Only voluntary churn is addressable by offers,Missing,Client,Not in data
+Cannibalisation and adverse selection,Offers to customers who would have stayed,Missing,Pilot with holdout,Covered by c in EV

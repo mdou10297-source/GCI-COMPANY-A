@@ -1,0 +1,19 @@
+check,result,status
+Client shape (rows x cols),"100,000 x 50",PASS
+Record shape (rows x cols),"100,000 x 51",PASS
+Client: Customer_ID missing,0,PASS
+Client: Customer_ID duplicated,0,PASS
+Client: fully duplicated rows,0,PASS
+Client: ID range,"1,000,001 - 1,100,000",PASS
+Record: Customer_ID missing,0,PASS
+Record: Customer_ID duplicated,0,PASS
+Record: fully duplicated rows,0,PASS
+Record: ID range,"1,000,001 - 1,100,000",PASS
+IDs in both tables,"100,000",PASS
+IDs only in Client / only in Record,0 / 0,PASS
+Column names shared besides the key,0,PASS
+Row order identical across files,True,PASS
+"Merged shape (one_to_one, inner)","100,000 x 100",PASS
+Rows lost in merge,0,PASS
+Feature-only duplicate rows after merge (ID excluded),0,PASS
+Constant columns,none,PASS

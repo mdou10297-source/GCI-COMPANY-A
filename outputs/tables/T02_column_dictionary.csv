@@ -1,0 +1,101 @@
+column,source_table,dtype,n_unique,missing_pct,description,leakage_risk
+rev_Mean,Record,float64,37468,0.36,Mean monthly revenue (charge amount),unverified
+mou_Mean,Record,float64,9730,0.36,Mean number of monthly minutes of use,unverified
+totmrc_Mean,Record,float64,8491,0.36,Mean total monthly recurring charge,unverified
+da_Mean,Record,float64,172,0.36,Mean number of directory assisted calls,unverified
+ovrmou_Mean,Record,float64,2638,0.36,Mean overage minutes of use,unverified
+ovrrev_Mean,Record,float64,12315,0.36,Mean overage revenue,unverified
+vceovr_Mean,Record,float64,7516,0.36,Mean revenue of voice overage,unverified
+datovr_Mean,Record,float64,774,0.36,Mean revenue of data overage,unverified
+roam_Mean,Record,float64,5337,0.36,Mean number of roaming calls,unverified
+change_mou,Record,float64,7711,0.89,Percentage change in monthly minutes of use vs previous three month average,medium
+change_rev,Record,float64,32537,0.89,Percentage change in monthly revenue vs previous three month average,medium
+drop_vce_Mean,Record,float64,328,0.0,Mean number of dropped (failed) voice calls,unverified
+drop_dat_Mean,Record,float64,60,0.0,Mean number of dropped (failed) data calls,unverified
+blck_vce_Mean,Record,float64,442,0.0,Mean number of blocked (failed) voice calls,unverified
+blck_dat_Mean,Record,float64,54,0.0,Mean number of blocked (failed) data calls,unverified
+unan_vce_Mean,Record,float64,986,0.0,Mean number of unanswered voice calls,unverified
+unan_dat_Mean,Record,float64,52,0.0,Mean number of unanswered data calls,unverified
+plcd_vce_Mean,Record,float64,2907,0.0,Mean number of attempted voice calls placed,unverified
+plcd_dat_Mean,Record,float64,389,0.0,Mean number of attempted data calls placed,unverified
+recv_vce_Mean,Record,float64,1829,0.0,Mean number of received voice calls,unverified
+recv_sms_Mean,Record,float64,94,0.0,(no description provided),unverified
+comp_vce_Mean,Record,float64,2316,0.0,Mean number of completed voice calls,unverified
+comp_dat_Mean,Record,float64,366,0.0,Mean number of completed data calls,unverified
+custcare_Mean,Record,float64,209,0.0,Mean number of customer care calls,medium
+ccrndmou_Mean,Record,float64,458,0.0,Mean rounded minutes of use of customer care calls,medium
+cc_mou_Mean,Record,float64,9231,0.0,Mean unrounded minutes of use of customer care (see CUSTCARE_MEAN) calls,medium
+inonemin_Mean,Record,float64,1312,0.0,Mean number of inbound calls less than one minute,unverified
+threeway_Mean,Record,float64,91,0.0,Mean number of three way calls,unverified
+mou_cvce_Mean,Record,float64,68951,0.0,Mean unrounded minutes of use of completed voice calls,unverified
+mou_cdat_Mean,Record,float64,4420,0.0,Mean unrounded minutes of use of completed data calls,unverified
+mou_rvce_Mean,Record,float64,51988,0.0,Mean unrounded minutes of use of received voice calls,unverified
+owylis_vce_Mean,Record,float64,882,0.0,Mean number of outbound wireless to wireless voice calls,unverified
+mouowylisv_Mean,Record,float64,26847,0.0,Mean unrounded minutes of use of outbound wireless to wireless voice calls,unverified
+iwylis_vce_Mean,Record,float64,536,0.0,(no description provided),unverified
+mouiwylisv_Mean,Record,float64,21287,0.0,Mean unrounded minutes of use of inbound wireless to wireless voice calls,unverified
+peak_vce_Mean,Record,float64,2125,0.0,Mean number of inbound and outbound peak voice calls,unverified
+peak_dat_Mean,Record,float64,236,0.0,Mean number of peak data calls,unverified
+mou_peav_Mean,Record,float64,64094,0.0,Mean unrounded minutes of use of peak voice calls,unverified
+mou_pead_Mean,Record,float64,3168,0.0,Mean unrounded minutes of use of peak data calls,unverified
+opk_vce_Mean,Record,float64,1928,0.0,Mean number of off-peak voice calls,unverified
+opk_dat_Mean,Record,float64,257,0.0,Mean number of off-peak data calls,unverified
+mou_opkv_Mean,Record,float64,59693,0.0,Mean unrounded minutes of use of off-peak voice calls,unverified
+mou_opkd_Mean,Record,float64,3539,0.0,Mean unrounded minutes of use of off-peak data calls,unverified
+drop_blk_Mean,Record,float64,514,0.0,Mean number of dropped or blocked calls,unverified
+attempt_Mean,Record,float64,2918,0.0,Mean number of attempted calls,unverified
+complete_Mean,Record,float64,2346,0.0,Mean number of completed calls,unverified
+callfwdv_Mean,Record,float64,45,0.0,Mean number of call forwarding calls,unverified
+callwait_Mean,Record,float64,263,0.0,Mean number of call waiting calls,unverified
+churn,Record,int64,2,0.0,Instance of churn between 31-60 days after observation date,TARGET
+months,Record,int64,56,0.0,Total number of months in service,low-medium
+Customer_ID,both,int64,100000,0.0,(no description provided),high
+uniqsubs,Client,int64,15,0.0,Number of unique subscribers in the household,unverified
+actvsubs,Client,int64,12,0.0,Number of active subscribers in household,medium
+new_cell,Client,str,3,0.0,New cell phone user,unverified
+crclscod,Client,str,54,0.0,Credit class code,unverified
+asl_flag,Client,str,2,0.0,Account spending limit,unverified
+totcalls,Client,int64,12230,0.0,Total number of calls over the life of the customer,unverified
+totmou,Client,float64,23752,0.0,Total minutes of use over the life of the customer,unverified
+totrev,Client,float64,76104,0.0,Total revenue,unverified
+adjrev,Client,float64,75274,0.0,Billing adjusted total revenue over the life of the customer,medium
+adjmou,Client,float64,23455,0.0,Billing adjusted total minutes of use over the life of the customer,medium
+adjqty,Client,int64,12185,0.0,Billing adjusted total number of calls over the life of the customer,medium
+avgrev,Client,float64,14863,0.0,Average monthly revenue over the life of the customer,unverified
+avgmou,Client,float64,57931,0.0,Average monthly minutes of use over the life of the customer,unverified
+avgqty,Client,float64,34704,0.0,Average monthly number of calls over the life of the customer,unverified
+avg3mou,Client,int64,3108,0.0,Average monthly minutes of use over the previous three months,low-medium
+avg3qty,Client,int64,1438,0.0,Average monthly number of calls over the previous three months,low-medium
+avg3rev,Client,int64,507,0.0,Average monthly revenue over the previous three months,low-medium
+avg6mou,Client,float64,2941,2.84,Average monthly minutes of use over the previous six months,low-medium
+avg6qty,Client,float64,1376,2.84,Average monthly number of calls over the previous six months,low-medium
+avg6rev,Client,float64,451,2.84,Average monthly revenue over the previous six months,low-medium
+prizm_social_one,Client,str,5,7.39,Social group letter only,unverified
+area,Client,str,19,0.04,Geogrpahic area,unverified
+dualband,Client,str,4,0.0,Dualband,unverified
+refurb_new,Client,str,2,0.0,Handset: refurbished or new,unverified
+hnd_price,Client,float64,17,0.85,Current handset price,unverified
+phones,Client,float64,24,0.0,Number of handsets issued,unverified
+models,Client,float64,14,0.0,Number of models issued,unverified
+hnd_webcap,Client,str,3,10.19,Handset web capability,unverified
+truck,Client,float64,2,1.73,Truck indicator,unverified
+rv,Client,float64,2,1.73,RV indicator,unverified
+ownrent,Client,str,2,33.71,Home owner/renter status,unverified
+lor,Client,float64,16,30.19,Length of residence,unverified
+dwlltype,Client,str,2,31.91,Dwelling Unit type,unverified
+marital,Client,str,5,1.73,Marital Status,unverified
+adults,Client,float64,6,23.02,Number of adults in household,unverified
+infobase,Client,str,2,22.08,InfoBase match,unverified
+income,Client,float64,9,25.44,Estimated income,unverified
+numbcars,Client,float64,3,49.37,Known number of vehicles,unverified
+HHstatin,Client,str,6,37.92,Premier household status indicator,unverified
+dwllsize,Client,str,15,38.31,Dwelling size,unverified
+forgntvl,Client,float64,2,1.73,Foreign travel dummy variable,unverified
+ethnic,Client,str,17,1.73,Ethnicity roll-up code,unverified
+kid0_2,Client,str,2,1.73,Child 0 - 2 years of age in household,unverified
+kid3_5,Client,str,2,1.73,Child 3 - 5 years of age in household,unverified
+kid6_10,Client,str,2,1.73,Child 6 - 10 years of age in household,unverified
+kid11_15,Client,str,2,1.73,Child 11 - 15 years of age in household,unverified
+kid16_17,Client,str,2,1.73,Child 16 - 17 years of age in household,unverified
+creditcd,Client,str,2,1.73,Credit card indicator,unverified
+eqpdays,Client,float64,1555,0.0,Number of days (age) of current equipment,low-medium

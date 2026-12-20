@@ -1,0 +1,25 @@
+comparison,kind,A,B,roc_auc_diff,roc_auc_p,pr_auc_diff,pr_auc_p,lift@10_diff,lift@10_p,brier_diff,brier_p,roc_auc_p_holm,pr_auc_p_holm,lift@10_p_holm,brier_p_holm
+LO: F2 vs F1,feature breadth,LO-F2,LO-F1,0.04929,0.0,0.06296,0.0,0.23531,0.0,-0.01011,0.0,0.0,0.0,1e-05,0.0
+LO: F3 vs F2 (leakage diagnostic),conditional features,LO-F3,LO-F2,0.00273,0.0003,0.0034,0.00088,0.01551,0.0601,-0.00068,0.00019,0.00212,0.00615,0.45897,0.00133
+RF: F2 vs F1,feature breadth,RF-F2,RF-F1,0.03676,0.0,0.04746,0.0,0.16961,0.0,-0.00672,0.0,0.0,0.0,1e-05,0.0
+RF: F3 vs F2 (leakage diagnostic),conditional features,RF-F3,RF-F2,0.00657,0.0,0.00815,0.0,0.02774,0.00147,-0.00124,0.0,0.0,1e-05,0.02056,0.0
+HG: F2 vs F1,feature breadth,HG-F2,HG-F1,0.05017,0.0,0.06179,0.0,0.2,0.0,-0.01188,0.0,0.0,0.0,0.0,0.0
+HG: F3 vs F2 (leakage diagnostic),conditional features,HG-F3,HG-F2,0.0122,0.0,0.01595,0.0,0.05095,0.00424,-0.00346,0.0,0.0,0.0,0.05515,0.0
+F1: HGB vs LR,model family,HG-F1,LO-F1,0.01354,0.0,0.01567,1e-05,0.07137,0.0044,-0.00245,0.0,0.0,0.00014,0.05515,0.0
+F1: RF vs LR,model family,RF-F1,LO-F1,0.01303,0.0,0.01471,0.00024,0.05763,0.00473,-0.00239,0.0,3e-05,0.00195,0.05515,1e-05
+F1: HGB vs RF,model family,HG-F1,RF-F1,0.00051,0.5666,0.00096,0.42687,0.01375,0.27712,-6e-05,0.63113,1.0,1.0,1.0,1.0
+F2: HGB vs LR,model family,HG-F2,LO-F2,0.01442,3e-05,0.01451,0.00012,0.03607,0.05737,-0.00421,2e-05,0.00024,0.00117,0.45897,0.00013
+F2: RF vs LR,model family,RF-F2,LO-F2,0.00049,0.74037,-0.00079,0.68132,-0.00807,0.60622,0.001,0.03009,1.0,1.0,1.0,0.18053
+F2: HGB vs RF,model family,HG-F2,RF-F2,0.01393,0.0,0.01529,0.0,0.04414,0.00137,-0.00522,0.0,0.0,0.0,0.02054,0.0
+LO-F1 vs B1 (handset-age-only),baseline,LO-F1,B1,0.02412,0.0,0.01845,0.0,0.0401,0.04357,-0.0047,0.0,0.0,4e-05,0.39634,0.0
+HG-F1 vs B1 (handset-age-only),baseline,HG-F1,B1,0.03766,0.0,0.03413,0.0,0.11148,0.00054,-0.00715,0.0,0.0,0.0,0.00912,0.0
+RF-F1 vs B1 (handset-age-only),baseline,RF-F1,B1,0.03715,0.0,0.03317,0.0,0.09773,0.00062,-0.00709,0.0,0.0,0.0,0.00996,0.0
+LO-F2 vs B1 (handset-age-only),baseline,LO-F2,B1,0.07342,0.0,0.08141,0.0,0.27541,0.0,-0.01482,0.0,0.0,0.0,0.0,0.0
+HG-F2 vs B1 (handset-age-only),baseline,HG-F2,B1,0.08783,0.0,0.09592,0.0,0.31148,0.0,-0.01903,0.0,0.0,0.0,0.0,0.0
+RF-F2 vs B1 (handset-age-only),baseline,RF-F2,B1,0.07391,0.0,0.08062,0.0,0.26734,0.0,-0.01381,0.0,0.0,0.0,2e-05,0.0
+A1: HGB F2 without tenure-derived vs HGB F2,tenure ablation,A1,HG-F2,-0.00691,0.0,-0.00619,0.00019,-0.01841,0.03963,0.00189,0.0,2e-05,0.00173,0.39634,2e-05
+A2: HGB F3 without change vs HGB F3,conditional-group ablation,A2-change,HG-F3,-0.01131,0.0,-0.0155,0.0,-0.04754,0.00046,0.00324,0.0,0.0,0.0,0.00826,0.0
+A2: HGB F3 without care vs HGB F3,conditional-group ablation,A2-care,HG-F3,-0.00085,0.23275,-0.00096,0.3836,0.00126,0.88067,0.00024,0.24707,1.0,1.0,1.0,1.0
+A2: HGB F3 without adjusted vs HGB F3,conditional-group ablation,A2-adjusted,HG-F3,-0.00014,0.84479,-0.00043,0.68347,0.00013,0.98597,3e-05,0.87989,1.0,1.0,1.0,1.0
+A2: HGB F3 without actvsubs vs HGB F3,conditional-group ablation,A2-actvsubs,HG-F3,-0.00093,0.18832,-0.00058,0.40867,0.0024,0.77672,0.00026,0.20555,1.0,1.0,1.0,1.0
+A2: HGB F3 without undocumented vs HGB F3,conditional-group ablation,A2-undocumented,HG-F3,9e-05,0.86341,4e-05,0.9585,0.00429,0.54734,-3e-05,0.84356,1.0,1.0,1.0,1.0

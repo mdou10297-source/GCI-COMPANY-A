@@ -1,0 +1,23 @@
+column(s),risk,reason
+Customer_ID,high,"Sequential ID; Spearman rho with tenure is strongly negative, so it encodes acquisition order. Exclude."
+change_mou,medium,% change vs previous 3-month average; reference window vs observation date undocumented; may include pre-churn run-down.
+change_rev,medium,Same concern as change_mou.
+custcare_Mean,medium,Care calls can be cancellation/retention calls made near the observation date; direction here is inverse. Confirm timing.
+ccrndmou_Mean,medium,Care-call minutes; same concern as custcare_Mean.
+cc_mou_Mean,medium,Care-call minutes; same concern as custcare_Mean.
+adjrev,medium,Billing-adjusted lifetime revenue; adjustments may be posted after account closure.
+adjmou,medium,Billing-adjusted lifetime minutes; same concern.
+adjqty,medium,Billing-adjusted lifetime calls; same concern.
+actvsubs,medium,Zero active subscribers in some accounts: may already be deactivated at snapshot.
+eqpdays,low-medium,Negative values show some equipment dated after the snapshot; snapshot timing is not uniform.
+months,low-medium,Minimum 6 and a spike at 11 months suggest a constructed cohort; verify sampling.
+avg3mou,low-medium,Rolling window; end date relative to the observation date is unstated.
+avg3qty,low-medium,Rolling window; end date relative to the observation date is unstated.
+avg3rev,low-medium,Rolling window; end date relative to the observation date is unstated.
+avg6mou,low-medium,Rolling window; end date relative to the observation date is unstated.
+avg6qty,low-medium,Rolling window; end date relative to the observation date is unstated.
+avg6rev,low-medium,Rolling window; end date relative to the observation date is unstated.
+"new_cell, refurb_new, phones, models",low-medium,Handset events; timing relative to the window unknown. 'U' (unknown) dominates new_cell (67%).
+"recv_sms_Mean, iwylis_vce_Mean",unverified,No official description. recv_sms_Mean is 99% zero. Do not use until Company A explains them.
+*_Mean usage/billing columns,unverified,'Mean' period and its end date relative to the observation date are not given; behaviour inside the 31-60 day window would leak.
+Demographic/household fields (InfoBase),low,Static enrichment; 22-49% missing. Missingness itself correlates with churn (see F01).

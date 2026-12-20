@@ -1,0 +1,18 @@
+﻿# Private datasets and internal documentation
+/telecom/
+/Client.csv
+/Record.csv
+/ENG_Company _A_ Dataset Overview.docx
+
+# Previous/incomplete deliverables
+/notebooks/MamadouDian.ipynb
+/notebooks/MamadouDian.zip
+/references/MamadouDian.pdf
+
+# Python environments and temporary files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
